@@ -1,0 +1,2 @@
+judge_error 测评机错误，比如remote的提交帐号错误等exception，手工重试
+network_error 自动重试
