@@ -13,4 +13,4 @@ It's stored as a integer, but represented as a string.
 - 8: `presentation_error`, the solution is correct but its presentation doesn't match the required.
 - 9: `runtime_error`, the solution segment fault during the execution.
 - 10: `compile_error`, the solution can't be compiled.
-- 11: `output_limit_exceeded`, the output length is exceeded to the maximum.
+- 11: `output_limit_exceeded`, the output length is exceeded than the maximum.
