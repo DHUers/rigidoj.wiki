@@ -2,13 +2,31 @@ The user can be separated by 4 types.
 
 - Not logged in.
 - Normal user.
-- Moderator: control the every bits of contest and problem things.
-- Admin: succeed to the moderator role. can touch site settings(deployments, site assets).
+- Moderator:
+  - Create problem and contests.
+  - Can set visibility of problems(in the problem list).
+- Admin: succeed to the moderator role.
+  - Can create and update group.
+  - Can touch site settings(deployments, site assets).
 
 ## Problem
 
 Restricted to: moderator
 
+Can set only visible to a group.
+
 ## Contest
 
 Restricted to: moderator
+
+Contest has 2 kinds of roles(judger should be a group):
+- Judger
+  - Can see the problems, but not before the contest begins.
+  - Can submit, but won't in the solution lists.
+  - Can check the source code & ranklist.
+  - View & reply to posts
+  - if the judger is moderator, he can:
+    - run the other judge of all the solution submitted in the contest.
+    - Edit the contest.
+    - Can see the problems.
+- Users
