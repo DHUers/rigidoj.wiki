@@ -33,3 +33,15 @@ Contest has 2 kinds of roles(judger should be a group):
     - Can see the problems (before the contest begins).
     - Send notification.
 - Users
+
+Has different permissions:
+- new?
+- create?
+- show?
+- show_problems?
+- update?
+- edit?
+- destroy?
+- submit_solution?
+- show_solution?
+- manage?
