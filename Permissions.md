@@ -45,7 +45,6 @@ Has different permissions:
   - edit?
   - destroy?
   - create_solution?
-  - show_solution?
   - rejudge_solution?
   - rejudge_all_solution?
   - manage_topic?
