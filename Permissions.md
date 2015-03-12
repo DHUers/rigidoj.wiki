@@ -39,8 +39,8 @@ Has different permissions:
   - new?
   - create?
 - Existed object
-  - show?
-  - show_details?
+  - show?(ranking)
+  - show_details?(solution records)
   - update?
   - edit?
   - destroy?
