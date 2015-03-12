@@ -25,8 +25,9 @@ Contest has 2 kinds of roles(judger should be a group):
   - Can submit, but won't in the solution lists.
   - Can check the source code & ranklist.
   - View & reply to posts
-  - if the judger is moderator, he can:
-    - run the other judge of all the solution submitted in the contest.
+  - If the judger is moderator, he can also:
+    - Run the other judge of all the solution submitted in the contest.
     - Edit the contest.
-    - Can see the problems.
+    - Can see the problems (before the contest begins).
+    - Send notification.
 - Users
