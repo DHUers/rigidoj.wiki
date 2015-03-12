@@ -35,13 +35,16 @@ Contest has 2 kinds of roles(judger should be a group):
 - Users
 
 Has different permissions:
-- new?
-- create?
-- show?
-- show_problems?
-- update?
-- edit?
-- destroy?
-- submit_solution?
-- show_solution?
-- manage?
+- Newly object
+  - new?
+  - create?
+- Existed object
+  - show?
+  - show_problems?
+  - update?
+  - edit?
+  - destroy?
+  - submit_solution?
+  - show_solution?
+  - rejudge_solution?
+  - rejudge_all_solution?
