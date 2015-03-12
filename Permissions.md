@@ -48,3 +48,5 @@ Has different permissions:
   - show_solution?
   - rejudge_solution?
   - rejudge_all_solution?
+  - manage_topic?
+  - send_notification?
