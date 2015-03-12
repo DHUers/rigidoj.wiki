@@ -44,7 +44,7 @@ Has different permissions:
   - update?
   - edit?
   - destroy?
-  - submit_solution?
+  - create_solution?
   - show_solution?
   - rejudge_solution?
   - rejudge_all_solution?
