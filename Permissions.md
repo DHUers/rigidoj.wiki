@@ -40,7 +40,7 @@ Has different permissions:
   - create?
 - Existed object
   - show?
-  - show_problems?
+  - show_details?
   - update?
   - edit?
   - destroy?
